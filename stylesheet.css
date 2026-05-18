@@ -1,0 +1,113 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+    /* 10px är 62,5 % av standardvärdet 16px */
+    font-size: 62.5%;
+}
+
+body {
+  background-color: #212529;
+  display: grid;
+  grid-template-columns: 30rem 1fr 20rem;
+
+  color: #ff922b;
+}
+
+header {
+    grid-column: 1 / span 2;
+
+    display: flex;
+}
+.header-left {
+  display: flex;
+  align-items: center;
+}
+.logo {
+  height: 80px; 
+  width: auto;
+  object-fit: contain;
+}
+.main-image-container {
+  grid-column: 1 / span 2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 4rem 2rem;
+}
+
+.main-image {
+  width: 60%;
+  max-width: 900px;
+  border-radius: 1rem;
+  box-shadow: 0 0 2rem rgba(255, 146, 43, 0.3);
+}
+
+nav {
+  grid-column: 1;
+  position: relative;
+  height: 4rem;
+}
+
+nav div {
+  position: absolute;
+  left: 20%;
+  transform: translateX(-50%);
+  top: 10rem;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  z-index: 10;
+}
+
+header .home {
+    /* width: 20rem;
+    height: 20rem; */
+}
+
+header .banner {
+  text-decoration: underline;
+  background-image: url(banner.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  width: 100%;
+  padding: 2rem 0;
+}
+header .banner h1 {
+  color: #ff922b;
+  background: none;
+  margin: 0;
+  text-shadow: 0 0 1rem #000000;
+  text-align: center;
+}
+.gallery {
+    grid-column: 3;
+    grid-row: 1 / span 2;
+}
+.btn-nav {
+  transition-duration: 0.4s;
+  background-color: #c45c00;
+  color: #c45c00;
+  border: none;
+  padding: 1rem 2rem;
+  font-size: 1.6rem;
+  cursor: pointer;
+  border-radius: 0.5rem;
+  width: 12rem;
+}
+
+.btn-nav:hover {
+  background-color: #8b0000;
+}
+.btn-nav:hover {
+  box-shadow: 0 0.8rem 1.6rem 0 rgba(0, 0, 0, 0.6);
+}
+
+a {
+    grid-column: 1 / span 3;
+}
