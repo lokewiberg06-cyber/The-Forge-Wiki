@@ -4,10 +4,10 @@
   box-sizing: border-box;
 }
 
- /* git add, git commit -m "", git push*/
+/* git add, git commit -m "", git push*/
 html {
-    /* 10px är 62,5 % av standardvärdet 16px */
-    font-size: 62.5%;
+  /* 10px är 62,5 % av standardvärdet 16px */
+  font-size: 62.5%;
 }
 
 body {
@@ -19,19 +19,21 @@ body {
 }
 
 header {
-    grid-column: 1 / span 2;
+  grid-column: 1 / span 2;
 
-    display: flex;
+  display: flex;
 }
 .header-left {
   display: flex;
   align-items: center;
 }
+/* .logo är för loggan i min websida. */
 .logo {
-  height: 80px; 
+  height: 80px;
   width: auto;
   object-fit: contain;
 }
+/* .main-image-container är för den stora bilden i mitten av min webplats eller den "Containern" som håller den*/
 .main-image-container {
   grid-column: 1 / span 2;
   display: flex;
@@ -39,16 +41,17 @@ header {
   align-items: center;
   padding: 4rem 2rem;
 }
-
+/* .main-image är för stylen för skälva fotot. */
 .main-image {
   width: 60%;
   max-width: 900px;
   border-radius: 1rem;
   box-shadow: 0 0 2rem rgba(255, 146, 43, 0.3);
 }
+/* Jag vet inte varför jag har två .main-image-container i min kod */
 .main-image-container {
   grid-column: 1 / span 2;
-  grid-row: 2; 
+  grid-row: 2;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -56,16 +59,16 @@ header {
 }
 
 nav {
+  position: absolute;
   grid-column: 1;
-  position: fixed;
+  margin-top: 8.5rem;
   top: 0;
   height: 4rem;
-  left: 5%;
+  left: 4%;
 }
 
 nav div {
-  position: absolute;
-  left: 20%;
+  left: 10%;
   transform: translateX(-50%);
   top: 10rem;
   display: flex;
@@ -74,13 +77,13 @@ nav div {
   z-index: 10;
 }
 
-header .home {
-    /* width: 20rem;
-    height: 20rem; */
+.home a {
+text-decoration: none;
+color:#ff922b;
+font-weight: bold;
 }
 
 header .banner {
-  text-decoration: underline;
   background-image: url(banner.png);
   background-size: cover;
   background-position: center;
@@ -90,14 +93,14 @@ header .banner {
   padding: 2rem 0;
 }
 header .banner h1 {
-  color: #ff922b;
+  color: #ff0800;
   background: none;
   margin: 0;
   text-shadow: 0 0 1rem #000000;
   text-align: center;
 }
 .gallery {
-grid-column: 3;
+  grid-column: 3;
   grid-row: 1 / span 4;
   display: flex;
   flex-direction: column;
@@ -114,7 +117,7 @@ grid-column: 3;
 }
 .btn-nav {
   transition-duration: 0.4s;
-  background-color: #c45c00;
+  background-color: #c42400;
   color: #c45c00;
   border: none;
   padding: 1rem 2rem;
@@ -122,6 +125,7 @@ grid-column: 3;
   cursor: pointer;
   border-radius: 0.5rem;
   width: 12rem;
+  font-weight: bold;
 }
 
 .btn-nav:hover {
@@ -132,5 +136,8 @@ grid-column: 3;
 }
 
 a {
-    grid-column: 1 / span 3;
+  grid-column: 1 / span 3;
+  text-decoration: none; /* removes the underline */
+  color: #424242; /* keeps text white */
+  font-weight: bold;
 }
